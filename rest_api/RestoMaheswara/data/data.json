@@ -1,0 +1,74 @@
+{
+  "menu": [
+    {
+      "kategori": "makanan",
+      "nama": "ayam bakar",
+      "deskripsi": "dengan aroma smoke, daging yang empuk rasanya gurih dari bumbunya.",
+      "harga": 20000,
+      "gambar": "ayamBakar.jpg"
+    },
+    {
+      "kategori": "makanan",
+      "nama": "ayam kremes",
+      "deskripsi": "Daging ayam ya empuk, gurih dari kremesnya dan sambal yangpedas",
+      "harga": 22000,
+      "gambar": "ayamKremes.jpg"
+    },
+    {
+      "kategori": "makanan",
+      "nama": "soto ayam",
+      "deskripsi": "gurih dari bumbunya, dan kuah yang panas dan segar, serta dengan ayam .",
+      "harga": 14000,
+      "gambar": "sotoayam.jpg"
+    },
+    {
+      "kategori": "makanan",
+      "nama": "soto daging",
+      "deskripsi": "daging yang empuk, buah yang gurih dan segar saat panas.",
+      "harga": 24000,
+      "gambar": "sotodaging.jpg"
+    },
+    {
+      "kategori": "makanan",
+      "nama": " soup ayam",
+      "deskripsi": "ayam yang empuk serta gurih dari kaldu ayam dan segar saat dimakan.",
+      "harga": 15000,
+      "gambar": "soupayam.jpg"
+    },
+    {
+      "kategori": "minuman",
+      "nama": "ice cream",
+      "deskripsi": "dengan rasa vanila,coklat stroberi.",
+      "harga": 8000,
+      "gambar": "icekrim.jpg"
+    },
+    {
+      "kategori": "minuman",
+      "nama": "es teh",
+      "deskripsi": "Teh rasa manis dengan es yang segar.",
+      "harga": 3000,
+      "gambar": "esteh.jpg"
+    },
+    {
+      "kategori": "minuman",
+      "nama": "es jeruk",
+      "deskripsi": "jeruk yang segar dan dengan rasa  sedikit asem.",
+      "harga": 3000,
+      "gambar": "esjerukmurni.jpg"
+    },
+    {
+      "kategori": "minuman",
+      "nama": "wedang jahe",
+      "deskripsi": "sruputan jahe anget yang bikin badan seger",
+      "harga": 5000,
+      "gambar": "wedang jahe.jpg"
+    },
+     {
+      "kategori": "minuman",
+      "nama": "wedang ronde",
+      "deskripsi": "bola ketan kenyal isi kacang dalam kuah jahe anget.",
+      "harga": 9000,
+      "gambar": "wedang ronde.jpg"
+    }
+  ]
+}
